@@ -1,3 +1,12 @@
 This sentence with `
 in-line code
 ` should appear on one line.
+
+One-sided spaces: ` x` and `- `.
+
+Space-only spans: ` ` and `    `.
+
+Paired spaces: ``   -  `` and `` `  ``.
+
+Line breaks: `before
+after`.
